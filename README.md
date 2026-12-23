@@ -6,6 +6,7 @@ Static portfolio website for **Opeyemi Emmanuel Alowooja** (Actor · Lagos, Nige
 
 - **Canonical URLs** — every page points Google to `https://alowoojaopeyemi.com/...` as the one true version.
 - **JSON-LD Person schema** — name, profession, nationality, Osun State origin, Lagos base, education (Akwa Ibom State Polytechnic + Nollywood Movie Academy Ibadan), debut (September 2023, Nollywood Arena TV) and portraits. This is what pushes Google toward a Knowledge Panel when someone searches "Opeyemi Emmanuel Alowooja" or "Opeyemi Alowooja".
+- **Name-variant coverage** — `alternateName` in the schema lists **Opeyemi Alowooja, Alowooja Opeyemi, Alowooja Emmanuel Opeyemi and Alowooja Emmanuel**, and the same variants appear in page text and sitemap image titles — so searches in any name order can find the site.
 - **JSON-LD Movie schema** — Agunbaniro, Oba Ika, Iyan Ogun Odun, 50/50 and Ijangbon Meji are marked up as Nollywood films starring Opeyemi, so his credits surface in search.
 - **JSON-LD ImageGallery + ImageObject schema** — every portrait, the Agunbaniro artwork and the 50/50 stills are explicitly tagged, so Google Images can rank his photos for name searches.
 - **sitemap.xml** — lists all 4 pages **plus 25 image entries** with descriptive captions (same approach as dalivebeats.com).
